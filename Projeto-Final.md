@@ -1,1 +1,1 @@
-Repositório com os arquivos do projeto final da discplica de Técnicas de Construção de Programas do 4º semestre do curso de Engenharia de Computação.
+Repositório com os arquivos do projeto final da discplica de técnicas de construção de proogramas do 4º semestre do curso de engenharia de computação.
